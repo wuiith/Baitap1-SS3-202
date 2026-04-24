@@ -15,7 +15,6 @@ values
 (3,'water spinach','food',10000),
 (4,'filtered fresh milk 4', 'food',28000);
 
-set SQL_SAFE_UPDATES = 0;
 
 update products
 set originalPrice = originalPrice*0.9
